@@ -1,0 +1,111 @@
+# Alps-Visit menu items
+#
+# material: a Bukkit material name (e.g. ENDER_PEARL) or head(<id>) for a head from HeadDatabase / HeadDB
+# model-id: optional custom model data: a number for legacy custom model data, or a string for an item model / string
+#           custom model data. Leave empty ('') for none.
+#
+# Item names and descriptions are translated and configured in the language files (lang/*.yml).
+# Warps and cities can override their item individually with /visitadmin warp <warp> item <material|head(id)>.
+
+menu:
+  border:
+    material: GRAY_STAINED_GLASS_PANE
+    model-id: ''
+  back:
+    material: ARROW
+    model-id: ''
+  close:
+    material: BARRIER
+    model-id: ''
+  next-page:
+    material: SPECTRAL_ARROW
+    model-id: ''
+  previous-page:
+    material: SPECTRAL_ARROW
+    model-id: ''
+  random-warp:
+    material: ENDER_EYE
+    model-id: ''
+  homes:
+    material: RED_BED
+    model-id: ''
+  empty:
+    material: PAPER
+    model-id: ''
+
+# Each country button covers 3x3 slots in the main menu: the large item in the center and the filler in the
+# eight slots around it (one filler for all countries). With a resource pack, the large item can be a model that
+# covers the whole 3x3 area and the filler an invisible item. The header item is shown at the top of the
+# country's own menu.
+countries:
+  filler:
+    material: WHITE_STAINED_GLASS_PANE
+    model-id: ''
+  AT:
+    large: { material: RED_BANNER, model-id: '' }
+    header: { material: RED_BANNER, model-id: '' }
+  CH:
+    large: { material: WHITE_BANNER, model-id: '' }
+    header: { material: WHITE_BANNER, model-id: '' }
+  LI:
+    large: { material: BLUE_BANNER, model-id: '' }
+    header: { material: BLUE_BANNER, model-id: '' }
+
+# Item of every state / canton (ISO 3166-2 code). Regions not listed here use defaults.region.
+regions:
+  AT-1: { material: MAP, model-id: '' } # Burgenland
+  AT-2: { material: MAP, model-id: '' } # Kärnten
+  AT-3: { material: MAP, model-id: '' } # Niederösterreich
+  AT-4: { material: MAP, model-id: '' } # Oberösterreich
+  AT-5: { material: MAP, model-id: '' } # Salzburg
+  AT-6: { material: MAP, model-id: '' } # Steiermark
+  AT-7: { material: MAP, model-id: '' } # Tirol
+  AT-8: { material: MAP, model-id: '' } # Vorarlberg
+  AT-9: { material: MAP, model-id: '' } # Wien
+  CH-AG: { material: MAP, model-id: '' } # Aargau
+  CH-AI: { material: MAP, model-id: '' } # Appenzell Innerrhoden
+  CH-AR: { material: MAP, model-id: '' } # Appenzell Ausserrhoden
+  CH-BE: { material: MAP, model-id: '' } # Bern
+  CH-BL: { material: MAP, model-id: '' } # Basel-Landschaft
+  CH-BS: { material: MAP, model-id: '' } # Basel-Stadt
+  CH-FR: { material: MAP, model-id: '' } # Fribourg
+  CH-GE: { material: MAP, model-id: '' } # Genève
+  CH-GL: { material: MAP, model-id: '' } # Glarus
+  CH-GR: { material: MAP, model-id: '' } # Graubünden
+  CH-JU: { material: MAP, model-id: '' } # Jura
+  CH-LU: { material: MAP, model-id: '' } # Luzern
+  CH-NE: { material: MAP, model-id: '' } # Neuchâtel
+  CH-NW: { material: MAP, model-id: '' } # Nidwalden
+  CH-OW: { material: MAP, model-id: '' } # Obwalden
+  CH-SG: { material: MAP, model-id: '' } # St. Gallen
+  CH-SH: { material: MAP, model-id: '' } # Schaffhausen
+  CH-SO: { material: MAP, model-id: '' } # Solothurn
+  CH-SZ: { material: MAP, model-id: '' } # Schwyz
+  CH-TG: { material: MAP, model-id: '' } # Thurgau
+  CH-TI: { material: MAP, model-id: '' } # Ticino
+  CH-UR: { material: MAP, model-id: '' } # Uri
+  CH-VD: { material: MAP, model-id: '' } # Vaud
+  CH-VS: { material: MAP, model-id: '' } # Valais
+  CH-ZG: { material: MAP, model-id: '' } # Zug
+  CH-ZH: { material: MAP, model-id: '' } # Zürich
+
+defaults:
+  region:
+    material: MAP
+    model-id: ''
+  warp:
+    material: ENDER_PEARL
+    model-id: ''
+  city:
+    material: BRICKS
+    model-id: ''
+  # The main warp of a city, highlighted at the top of the city menu
+  main-warp:
+    material: NETHER_STAR
+    model-id: ''
+  home:
+    material: RED_BED
+    model-id: ''
+
+# NOTE: Do not change!
+version: "1.0"

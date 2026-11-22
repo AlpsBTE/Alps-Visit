@@ -3,7 +3,7 @@ plugins {
 }
 
 repositories {
-    //mavenLocal() // NEVER use in production builds/push
+    // mavenLocal() // NEVER use in Production/Commits!
     maven {
         url = uri("https://repo.maven.apache.org/maven2/")
     }
@@ -13,39 +13,12 @@ repositories {
     }
 
     maven {
-        url = uri("https://libraries.minecraft.net/")
-    }
-
-    maven {
-        url = uri("https://repo.codemc.org/repository/maven-public/")
-    }
-
-    maven {
         url = uri("https://mvn.alps-bte.com/repository/alps-bte/")
-    }
-
-    maven {
-        url = uri("https://repo.dachstein.cloud/nexus/content/repositories/btegermany")
-    }
-
-    maven {
-        url = uri("https://jitpack.io")
-    }
-
-    maven {
-        url = uri("https://maven.daporkchop.net/")
-    }
-
-    maven {
-        url = uri("https://maven.smyler.net/releases/")
-    }
-
-    maven {
-        url = uri("https://mvn.wesjd.net/")
     }
 }
 
-group = "de.btegermany"
+group = "com.alpsbte"
+version = "1.0.0-SNAPSHOT"
 
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
@@ -55,5 +28,10 @@ tasks.withType<Javadoc> {
     options.encoding = "UTF-8"
 }
 
-java.sourceCompatibility = JavaVersion.VERSION_21
-java.targetCompatibility = JavaVersion.VERSION_21
+tasks.withType<Test> {
+    useJUnitPlatform()
+}
+
+// Paper 26.x and Velocity 4 both require Java 25
+java.sourceCompatibility = JavaVersion.VERSION_25
+java.targetCompatibility = JavaVersion.VERSION_25

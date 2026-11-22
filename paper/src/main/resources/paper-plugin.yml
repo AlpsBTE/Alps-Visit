@@ -1,0 +1,45 @@
+name: Alps-Visit
+version: '${version}'
+main: com.alpsbte.visit.paper.AlpsVisit
+api-version: '26.3'
+description: Warps, homes and /back for the Alps BTE network. Requires Alps-Visit on the Velocity proxy.
+website: https://alps-bte.com
+authors: [ Alps BTE ]
+
+dependencies:
+  server:
+    LangLibs:
+      required: true
+      load: BEFORE
+      join-classpath: true
+    HeadDB:
+      required: false
+      load: BEFORE
+      join-classpath: true
+    HeadDatabase:
+      required: false
+      load: BEFORE
+      join-classpath: true
+
+permissions:
+  alpsbte.warp:
+    description: Use /warp and the warp menu
+    default: true
+  alpsbte.home:
+    description: Use /home, /sethome and /delhome
+    default: true
+  alpsbte.back:
+    description: Use /back
+    default: true
+  alpsbte.warp.set:
+    description: Create and move warps with /setwarp
+    default: op
+  alpsbte.warp.delete:
+    description: Delete warps with /delwarp
+    default: op
+  alpsbte.visit.admin:
+    description: Edit warps and manage cities with /visitadmin
+    default: op
+    children:
+      alpsbte.warp.set: true
+      alpsbte.warp.delete: true

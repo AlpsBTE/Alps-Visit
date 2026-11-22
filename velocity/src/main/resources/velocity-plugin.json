@@ -1,0 +1,12 @@
+{
+  "id": "alps-visit",
+  "name": "Alps-Visit",
+  "version": "${version}",
+  "main": "com.alpsbte.visit.velocity.AlpsVisitVelocity",
+  "url": "https://alps-bte.com",
+  "description": "Stores warps and homes and routes teleports across the Alps BTE network.",
+  "authors": [
+    "Alps BTE"
+  ],
+  "dependencies": []
+}

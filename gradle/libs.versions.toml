@@ -1,46 +1,35 @@
 # https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
+
 [versions]
-com-google-code-gson-gson = "2.14.0"
-com-google-guava-guava = "33.6.0-jre"
-com-mojang-authlib = "4.0.43"
-com-mysql-mysql-connector-j = "9.7.0"
-com-velocitypowered-velocity-api = "4.1.0-SNAPSHOT"
-commons-io-commons-io = "2.22.0"
-io-netty-netty-buffer = "4.2.15.Final"
-io-papermc-paper-paper-api = "1.21.10-R0.1-SNAPSHOT"
-junit-junit = "4.13.2"
-li-cinnazeyy-langlibs-api = "1.5.2"
-net-buildtheearth-terraminusminus-terraminusminus-bukkit = "2.2.0-1.21.8"
-org-json-json = "20260522"
-# https://plugins.gradle.org/plugin/io.freefair.lombok
-lombok = "9.5.0"
-# https://github.com/GradleUp/shadow/releases
-shadow = "9.6.0"
-# https://mvnrepository.com/artifact/com.github.spotbugs/spotbugs-annotations
-spotbugs-annotations = "4.10.2"
-dev-triumphteam-triumph-gui = "3.1.13"
-net-wesjd-anvilgui = "1.10.13-SNAPSHOT"
-com-alpsbte-alpslib = "1.0.0"
+com-alpsbte-alpslib-alpslib-io = "1.2.5" # https://mvn.alps-bte.com/service/rest/repository/browse/alps-bte/com/alpsbte/alpslib/alpslib-io/
+com-alpsbte-alpslib-alpslib-utils = "1.6.0" # https://mvn.alps-bte.com/service/rest/repository/browse/alps-bte/com/alpsbte/alpslib/alpslib-utils/
+com-alpsbte-canvas = "1.3.2" # https://mvn.alps-bte.com/service/rest/repository/browse/alps-bte/com/alpsbte/canvas/
+com-google-guava-guava = "33.6.0-jre" # https://github.com/google/guava/releases
+com-velocitypowered-velocity-api = "4.3.1" # https://repo.papermc.io/#browse/browse:maven-public:com%2Fvelocitypowered%2Fvelocity-api
+com-zaxxer-hikaricp = "7.0.2" # https://github.com/brettwooldridge/HikariCP/releases
+io-papermc-paper-paper-api = "26.3.build.257-stable" # https://repo.papermc.io/#browse/browse:maven-public:io%2Fpapermc%2Fpaper%2Fpaper-api
+li-cinnazeyy-langlibs-api = "1.6.0" # https://mvn.alps-bte.com/service/rest/repository/browse/alps-bte/li/cinnazeyy/LangLibs-API/
+org-jetbrains-annotations = "26.0.2" # https://github.com/JetBrains/java-annotations/releases
+org-junit-junit-bom = "5.13.4" # https://github.com/junit-team/junit-framework/releases
+org-mariadb-jdbc-mariadb-java-client = "3.5.7" # https://mariadb.com/docs/connectors/mariadb-connector-j/mariadb-connector-j-release-notes
+org-spongepowered-configurate-yaml = "4.2.0" # https://github.com/SpongePowered/Configurate/releases
+shadow = "9.6.0" # https://github.com/GradleUp/shadow/releases
 
 [libraries]
-com-google-code-gson-gson = { module = "com.google.code.gson:gson", version.ref = "com-google-code-gson-gson" }
+com-alpsbte-alpslib-alpslib-io = { module = "com.alpsbte.alpslib:alpslib-io", version.ref = "com-alpsbte-alpslib-alpslib-io" }
+com-alpsbte-alpslib-alpslib-utils = { module = "com.alpsbte.alpslib:alpslib-utils", version.ref = "com-alpsbte-alpslib-alpslib-utils" }
+com-alpsbte-canvas = { module = "com.alpsbte:canvas", version.ref = "com-alpsbte-canvas" }
 com-google-guava-guava = { module = "com.google.guava:guava", version.ref = "com-google-guava-guava" }
-com-mojang-authlib = { module = "com.mojang:authlib", version.ref = "com-mojang-authlib" }
-com-mysql-mysql-connector-j = { module = "com.mysql:mysql-connector-j", version.ref = "com-mysql-mysql-connector-j" }
 com-velocitypowered-velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "com-velocitypowered-velocity-api" }
-commons-io-commons-io = { module = "commons-io:commons-io", version.ref = "commons-io-commons-io" }
-io-netty-netty-buffer = { module = "io.netty:netty-buffer", version.ref = "io-netty-netty-buffer" }
+com-zaxxer-hikaricp = { module = "com.zaxxer:HikariCP", version.ref = "com-zaxxer-hikaricp" }
 io-papermc-paper-paper-api = { module = "io.papermc.paper:paper-api", version.ref = "io-papermc-paper-paper-api" }
-junit-junit = { module = "junit:junit", version.ref = "junit-junit" }
 li-cinnazeyy-langlibs-api = { module = "li.cinnazeyy:LangLibs-API", version.ref = "li-cinnazeyy-langlibs-api" }
-net-buildtheearth-terraminusminus-terraminusminus-bukkit = { module = "net.buildtheearth.terraminusminus:terraminusminus-bukkit", version.ref = "net-buildtheearth-terraminusminus-terraminusminus-bukkit" }
-org-json-json = { module = "org.json:json", version.ref = "org-json-json" }
-spotbugs-annotations = { module = "com.github.spotbugs:spotbugs-annotations", version.ref = "spotbugs-annotations" }
-dev-triumphteam-triumph-gui = { module = "dev.triumphteam:triumph-gui", version.ref = "dev-triumphteam-triumph-gui" }
-net-wesjd-anvilgui = { module = "net.wesjd:anvilgui", version.ref = "net-wesjd-anvilgui" }
-com-alpsbte-alpslib = { module = "com.alpsbte.alpslib:alpslib-geo", version.ref = "com-alpsbte-alpslib" }
-org-slf4j-api = { module = "org.slf4j:slf4j-api" }
+org-jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "org-jetbrains-annotations" }
+org-junit-junit-bom = { module = "org.junit:junit-bom", version.ref = "org-junit-junit-bom" }
+org-junit-jupiter-junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+org-junit-platform-junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+org-mariadb-jdbc-mariadb-java-client = { module = "org.mariadb.jdbc:mariadb-java-client", version.ref = "org-mariadb-jdbc-mariadb-java-client" }
+org-spongepowered-configurate-yaml = { module = "org.spongepowered:configurate-yaml", version.ref = "org-spongepowered-configurate-yaml" }
 
 [plugins]
 shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
-lombok = { id = "io.freefair.lombok", version.ref = "lombok" }

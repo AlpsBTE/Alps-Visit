@@ -1,7 +1,7 @@
-rootProject.name = "BTEG-Teleportation"
-include(":bteg-teleportation-api")
-include(":bteg-teleportation-bukkit")
-include(":bteg-teleportation-velocity")
-project(":bteg-teleportation-api").projectDir = file("API")
-project(":bteg-teleportation-bukkit").projectDir = file("Bukkit")
-project(":bteg-teleportation-velocity").projectDir = file("Velocity")
+rootProject.name = "alps-visit"
+include(":alps-visit-common")
+include(":alps-visit-paper")
+include(":alps-visit-velocity")
+project(":alps-visit-common").projectDir = file("common")
+project(":alps-visit-paper").projectDir = file("paper")
+project(":alps-visit-velocity").projectDir = file("velocity")

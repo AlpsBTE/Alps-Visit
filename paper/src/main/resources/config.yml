@@ -1,0 +1,44 @@
+# Alps-Visit (Paper) configuration
+
+chat:
+  # Prefixes of chat messages (MiniMessage format)
+  info-prefix: "<dark_gray>[<aqua>Visit</aqua>]</dark_gray> "
+  alert-prefix: "<dark_gray>[<red>Visit</red>]</dark_gray> "
+
+teleport:
+  # Sound played when a player arrives at a warp, home or their /back location
+  sound: "minecraft:entity.enderman.teleport"
+  volume: 1.0
+  pitch: 1.0
+  # Title shown when arriving at a warp: the warp's display name, with "Welcome!" as subtitle
+  title:
+    enabled: true
+    fade-in-ticks: 10
+    stay-ticks: 50
+    fade-out-ticks: 20
+    # Render the subtitle in Unicode small capitals (ᴡᴇʟᴄᴏᴍᴇ!)
+    small-caps-subtitle: true
+
+homes:
+  # Maximum number of homes per player. Grant alpsbte.home.limit.<n> to allow more (or fewer) for specific players.
+  max-homes: 5
+  # Worlds of this server in which players can set homes. "*" allows every world, an empty list ([]) none,
+  # e.g. [] on the hub and the Terra worlds on the Terra server. Existing homes can still be used everywhere.
+  allowed-worlds:
+    - "*"
+
+menu:
+  # Hide states/cantons that have no warps yet
+  hide-empty-regions: false
+  # Fill the empty slots of the top and bottom menu rows with the border item (items.yml: menu.border).
+  # Ignored while custom-background is on.
+  border: true
+  # Draw the menu backgrounds of the Alps-Resourcepack (a font glyph in front of each menu title).
+  # Only turn this on when every player has the resource pack: without it, the titles show the raw characters.
+  custom-background: false
+
+# Commands that would overwrite or delete something have to be repeated within this many seconds
+confirm-seconds: 15
+
+# NOTE: Do not change!
+version: "1.0"
